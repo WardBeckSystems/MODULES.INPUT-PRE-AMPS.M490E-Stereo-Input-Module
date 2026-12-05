@@ -43,7 +43,7 @@
  ],
  "sources": [
   "DOCUMENTS/RECENT SCANS/WBSps.ca 20210317 - Large pile of D/19xx - DOC - 490-02-006 - RIIZ IOK SWIO ATT CUT STEREO INPUT MODULE.jpg",
-  "Engineering/RTO-144/M490E/M490E.rto144.json"
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PINOUTS/M490E.rto144.json"
  ],
  "pins": [
   {
@@ -168,6 +168,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490E/M490E.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PINOUTS/M490E.rto144.json"
  }
 }
