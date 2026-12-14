@@ -16,6 +16,8 @@ Ward-Beck Systems M490E, 1978|11. Wiki page: [M490E on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [8 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 <!-- /module data -->
 
 ## Photos
