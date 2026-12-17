@@ -18,6 +18,8 @@ Ward-Beck Systems M490E, 1978|11. Wiki page: [M490E on WBSps.ca](https://wardbec
 
 **For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
